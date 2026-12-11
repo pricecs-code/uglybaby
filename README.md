@@ -1,2 +1,2 @@
 # uglybaby
-Place where all Ping-related demos start
+Place where all demos start
